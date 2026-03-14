@@ -1,0 +1,72 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url("maman.png");
+    background-position: center;
+    background-size: cover;
+}
+
+section{
+    background-color: transparent;
+    border: 2px solid rgba(255,255,255,0.2);
+    padding: 30px;
+    width: 420px;
+    border-radius: 20px;
+}
+
+section h1{
+    font-size: 30px;
+    text-align: center;
+    color: white;
+}
+
+.input{
+    width: 100%;
+    margin: 15px 0;
+}
+
+.input input{
+    width: 100%;
+    padding: 15px;
+    border-radius: 25px;
+    outline: none;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.input input::placeholder{
+    color: white;
+}
+
+.remenber-forgot{
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.login-btn{
+    width: 100%;
+    padding: 15px;
+    border-radius: 25px;
+    border: 0;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-link{
+    text-align: center;
+    margin-top: 25px;
+    color: white;
+}
